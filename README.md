@@ -120,7 +120,7 @@ Currently evolving the project while studying backend architecture, business rul
 ---
 
 ## 📊 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Kewincaue&layout=compact&theme=dracula&langs_count=6)
+![Top Languages](https://raw.githubusercontent.com/Kewincaue/Kewincaue/main/profile/top-langs.svg)
 
 
 ---
