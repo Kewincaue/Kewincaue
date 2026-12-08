@@ -1,90 +1,126 @@
-<div align="center">
-  <img src="https://i.pinimg.com/originals/0f/25/e4/0f25e4668c1c7740b5ed41835339d67f.gif" alt="Software Developer">
-</div>
+&#x20;\<div align="center">   \<img src="[https://i.pinimg.com/originals/0f/25/e4/0f25e4668c1c7740b5ed41835339d67f.gif](https://i.pinimg.com/originals/0f/25/e4/0f25e4668c1c7740b5ed41835339d67f.gif)" alt="Software Developer"> \</div>
 
-# 🚀 Kewin Cauê | Backend & AI-Focused Developer
+# 🚀 Kewin Cauê | Java Backend Developer
 
 ## 👨‍💻 About Me
 
-Backend-focused developer building SaaS products and AI-powered solutions for real-world business problems.
+IT professional with over 4 years of experience in the technology industry, working with system implementation, technical support, software testing, and maintenance of ERP, Web, and mobile applications.
 
-Currently evolving toward Full Stack development with a strong emphasis on scalable systems, clean architecture, and data-driven products.
+Currently focusing on **Backend Development with Java**, studying programming logic, Object-Oriented Programming (OOP), Spring Boot, and REST API development.
+
+I have experience working with software solutions, database operations, troubleshooting, and collaboration with development teams.
+
+Passionate about technology, problem-solving, and continuously learning new concepts to build reliable and efficient software.
 
 ---
 
 ## 🧠 Currently Learning & Building
 
-- Advanced Python
-- FastAPI
-- SaaS Architecture
-- Natural Language Processing (NLP)
-- AI API Integrations
-- Subscription Systems (Stripe)
+- Java Programming
+- Object-Oriented Programming (OOP)
+- Spring Boot
+- RESTful API Development
+- Programming Logic & Algorithms
+- Data Structures
+- SQL & Relational Databases
+- Software Engineering Fundamentals
+- English Language
 
 ---
 
 ## 💻 Tech Stack & Skills
 
 ### 🚀 Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=python,javascript)](https://skillicons.dev)
+
+
 
 ---
 
 ### ⚙️ Backend & APIs
-[![My Skills](https://skillicons.dev/icons?i=fastapi,nodejs)](https://skillicons.dev)
 
----
 
-### 🎨 Frontend
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,html,css)](https://skillicons.dev)
 
 ---
 
 ### 🗄️ Databases
-[![My Skills](https://skillicons.dev/icons?i=postgresql,mysql,mongodb)](https://skillicons.dev)
+
+
 
 ---
 
-### 🤖 AI & Data Processing
+### 🧩 Programming Concepts
 
-- NLP  
-- LLM Integration  
-- Text Processing  
-- Data Analysis  
-
----
-
-### 💳 SaaS & Payments
-
-- Stripe Integration  
-- Subscription Logic  
-- JWT Authentication  
+- Object-Oriented Programming (OOP)
+- Programming Logic
+- Algorithms & Problem Solving
+- Data Structures
+- REST API Concepts
+- Software Development Fundamentals
 
 ---
 
-### 🛠️ Tools & DevOps
-[![My Skills](https://skillicons.dev/icons?i=git,github,vercel,linux,vscode)](https://skillicons.dev)
+### 🔧 Automation & Development
+
+- Python
+- FastAPI
+- n8n
+- Workflow Automation
+- API Integrations
 
 ---
 
-## 📌 Main Project in Development
+### 🛠️ Tools & Development Environment
 
-🚀 **Amazon Review Intelligence Tool**  
-An AI-powered SaaS platform designed for Amazon sellers to extract actionable insights from product reviews and improve decision-making.
+
+
+---
+
+## 💼 Professional Background
+
+Over 4 years of experience in IT, including:
+
+- Technical Support & System Implementation
+- ERP, Web & Mobile Applications
+- Software Testing & Functional Validation
+- Bug Identification & Documentation
+- Database Operations & SQL Queries
+- Technical Troubleshooting
+- Collaboration with Development Teams
+
+---
+
+## 📌 Projects
+
+### 🏦 Digital Bank API
+
+A practical backend development project focused on learning Java and applying Object-Oriented Programming concepts.
+
+Currently evolving the project while studying backend architecture, business rules, and API development.
+
+**Main focus:** Java | OOP | Spring Boot | REST APIs
+
+---
+
+## 📚 Continuous Learning
+
+- Java Backend Development
+- Spring Boot Ecosystem
+- Problem Solving with Algorithms
+- Software Engineering
+- Technical English
 
 ---
 
 ## 📊 GitHub Stats
-![Kewincaue's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kewincaue&theme=dracula&show_icons=true)
+
+
 
 ---
 
-## 📊 Top Langs
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?Kewincaue=anuraghazra&layout=compact)](https://github.com/EthanJamesLew/github-readme-stats-academic)
+## 📊 Top Languages
+
+
 
 ---
 
 ## 🤝 Let's Connect
-
-[![Instagram](https://img.shields.io/badge/-kewincaue-purple?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/kewincaue/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kewin-cau%C3%AA/)
