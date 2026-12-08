@@ -31,19 +31,19 @@ Passionate about technology, problem-solving, and continuously learning new conc
 ## 💻 Tech Stack & Skills
 
 ### 🚀 Programming Languages
-
+[![My Skills](https://skillicons.dev/icons?i=java,python)](https://skillicons.dev)
 
 
 ---
 
 ### ⚙️ Backend & APIs
-
+[![My Skills](https://skillicons.dev/icons?i=spring,fastapi)](https://skillicons.dev)
 
 
 ---
 
 ### 🗄️ Databases
-
+[![My Skills](https://skillicons.dev/icons?i=mysql,postgresql)](https://skillicons.dev)
 
 
 ---
@@ -70,7 +70,7 @@ Passionate about technology, problem-solving, and continuously learning new conc
 ---
 
 ### 🛠️ Tools & Development Environment
-
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,idea,netbeans,postman)](https://skillicons.dev)
 
 
 ---
@@ -112,15 +112,26 @@ Currently evolving the project while studying backend architecture, business rul
 ---
 
 ## 📊 GitHub Stats
-
+![GitHub Stats](./profile/stats.svg)
 
 
 ---
 
 ## 📊 Top Languages
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Kewincaue&layout=compact&theme=dracula&langs_count=6)
 
 
 ---
 
 ## 🤝 Let's Connect
+<div align="left">
+  <a href="https://www.linkedin.com/in/kewin-cau%C3%AA/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/kewincaue/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://github.com/Kewincaue">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</div>
